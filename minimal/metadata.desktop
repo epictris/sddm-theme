@@ -1,0 +1,7 @@
+[SddmGreeterTheme]
+Name=Minimal
+Description=Minimal Theme
+Author=Tristan Bray
+Version=0.1
+MainScript=Main.qml
+Theme-Id=minimal

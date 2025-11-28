@@ -1,0 +1,2 @@
+sudo rm -r /usr/share/sddm/themes/minimal
+sudo cp -r minimal /usr/share/sddm/themes
